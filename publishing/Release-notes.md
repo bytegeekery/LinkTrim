@@ -1,12 +1,12 @@
-# LinkTrim 1.0.0
+LinkTrim by [byteGeekery](https://www.bytegeekery.com/) lets you remove common tracking parameters from a link before you share it. Preview the result, choose which parameters to keep, and copy the link. All processing happens on your device.
 
-The first release of LinkTrim by [byteGeekery](https://www.bytegeekery.com/). Review common tracking parameters, choose which ones to remove and copy a link without navigating away.
+## Downloads
 
-- Chrome desktop users can extract **LinkTrim-chrome-1.0.0.zip** and load the folder through Developer mode.
-- **LinkTrim-firefox-1.0.0.zip** is unsigned. Use it for temporary testing in Firefox 142+ or for submission to Mozilla. Permanent Firefox installation needs a signed build.
+| Browser | Package | Installation |
+| --- | --- | --- |
+| Chrome desktop | [Download Chrome ZIP](https://raw.githubusercontent.com/bytegeekery/LinkTrim/refs/tags/v1.0.0/downloads/LinkTrim-chrome-1.0.0.zip) | Extract the ZIP. Open `chrome://extensions`, enable Developer mode, and choose **Load unpacked**. |
+| Firefox desktop 142+ | [Download unsigned Firefox ZIP](https://raw.githubusercontent.com/bytegeekery/LinkTrim/refs/tags/v1.0.0/downloads/LinkTrim-firefox-1.0.0.zip) | For temporary testing and Mozilla submission. Permanent installation requires Mozilla signing. |
 
-The project README includes installation instructions, screenshots, examples and a privacy policy. Use the browser-specific ZIP under Assets. GitHub's automatic source archives contain the entire project.
+Use the browser packages above. GitHub’s automatically generated source archives include the entire project.
 
-## Installation
-
-[Chrome and Firefox instructions](https://github.com/bytegeekery/LinkTrim/blob/v1.0.0/README.md#install) · [How to use LinkTrim](https://github.com/bytegeekery/LinkTrim/blob/v1.0.0/docs/how-to-use.md) · [Privacy policy](https://github.com/bytegeekery/LinkTrim/blob/v1.0.0/PRIVACY.md)
+[Installation guide](https://github.com/bytegeekery/LinkTrim/blob/v1.0.0/README.md#install) · [How to use LinkTrim](https://github.com/bytegeekery/LinkTrim/blob/v1.0.0/docs/how-to-use.md) · [Privacy policy](https://github.com/bytegeekery/LinkTrim/blob/v1.0.0/PRIVACY.md) · [SHA-256 checksums](https://github.com/bytegeekery/LinkTrim/blob/v1.0.0/downloads/SHA256SUMS.txt)
