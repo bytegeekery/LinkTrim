@@ -46,14 +46,14 @@
 <g fill="none" stroke="#fffaf2" stroke-width="5.5" stroke-linecap="round"><path d="M24 29l-8 8a9 9 0 0 0 13 13l8-8M40 35l8-8a9 9 0 0 0-13-13l-8 8M25 39l14-14"/></g>
 <path d="M15 9l2.5 6.5L24 18l-6.5 2.5L15 27l-2.5-6.5L6 18l6.5-2.5zM49 38l2.5 6.5L58 47l-6.5 2.5L49 56l-2.5-6.5L40 47l6.5-2.5z" fill="#ffdb91"/>
 </svg>
-Browser extension · Version 1.0.0</div>
+Browser extension · Version 1.1.0</div>
 <h2>LinkTrim</h2>
 <p>Remove tracking tags before you share a link. Keep the search terms, video timestamps and sections you want.</p>
 </div>
 <div class="lt-chooser">
-<strong>Choose your desktop browser</strong>
+<strong>Choose your browser</strong>
 <div class="lt-options" role="group" aria-label="Desktop browser">
-<button type="button" data-lt="chrome" aria-pressed="true">Chrome</button>
+<button type="button" data-lt="chrome" aria-pressed="true">Chrome desktop</button>
 <button type="button" data-lt="firefox" aria-pressed="false">Firefox</button>
 </div>
 <div aria-live="polite"><a class="lt-btn" aria-disabled="true" rel="noopener noreferrer" target="_blank">Chrome download coming soon</a>
@@ -64,7 +64,7 @@ Browser extension · Version 1.0.0</div>
 <div class="lt-guide">
 <h2>How it works</h2>
 <div class="lt-steps">
-<div class="lt-step"><h3><b>01</b> Open a link</h3><p>Click LinkTrim in your toolbar to use the current address, or paste a different link into the popup.</p></div>
+<div class="lt-step"><h3><b>01</b> Open a link</h3><p>Open LinkTrim from the toolbar or the Extensions menu in Firefox for Android. You can also paste a link.</p></div>
 <div class="lt-step"><h3><b>02</b> Choose what to remove</h3><p>Checked parameters will be removed from the copy. Uncheck a name to keep it.</p></div>
 <div class="lt-step"><h3><b>03</b> Copy and share</h3><p>Check the preview and select <strong>Copy clean link</strong>. Your original tab stays open.</p></div>
 </div>
@@ -85,7 +85,7 @@ Browser extension · Version 1.0.0</div>
 <script>
 (function(){
 var repository = "https://github.com/bytegeekery/LinkTrim";
-var chromeDownload = "https://raw.githubusercontent.com/bytegeekery/LinkTrim/refs/tags/v1.0.0/downloads/LinkTrim-chrome-1.0.0.zip";
+var chromeDownload = "https://raw.githubusercontent.com/bytegeekery/LinkTrim/refs/tags/v1.1.0/downloads/LinkTrim-chrome-1.1.0.zip";
 var firefoxListing = "";
 var root=document.getElementById('bg-linktrim');
 var source=root.querySelector('.lt-src');
@@ -101,12 +101,12 @@ function choose(mode){
  if(url){target.href=url;target.removeAttribute('aria-disabled');}
  else{target.removeAttribute('href');target.setAttribute('aria-disabled','true');}
  target.textContent=url?(ff?'Add to Firefox ↗':'Download Chrome ZIP'):browserName+' download coming soon';
- root.querySelector('.lt-hint').textContent=ff?'Firefox 142 or newer · Firefox Add-ons':'ZIP file · Manual installation and updates';
+ root.querySelector('.lt-hint').textContent=ff?'Desktop and Android · Firefox 142 or newer':'ZIP file · Manual installation and updates';
  root.querySelector('.lt-install-title').textContent='How to install on '+browserName;
- install.textContent=ff?'Open the official Firefox Add-ons listing, choose Add to Firefox, review the permissions and confirm. Open the extensions menu to pin LinkTrim.':chromeSteps;
+ install.textContent=ff?'Once published, open the official listing in Firefox 142 or newer and select Add to Firefox. Review the permissions and confirm. On Android, open the Firefox menu and choose Extensions, then LinkTrim. On desktop, pin LinkTrim to the toolbar.':chromeSteps;
 }
 root.querySelectorAll('[data-lt]').forEach(function(el){el.addEventListener('click',function(){choose(el.dataset.lt);});});
-choose(/Firefox\//.test(navigator.userAgent)?'firefox':'chrome');
+choose(/Firefox\/|Android/i.test(navigator.userAgent)?'firefox':'chrome');
 })();
 </script>
 </div>

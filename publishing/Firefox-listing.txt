@@ -8,7 +8,7 @@ Summary
 Preview and remove tracking parameters from URLs before sharing. Choose what to keep and copy the result. Made by byteGeekery.
 
 Description
-Open LinkTrim on a web page or paste a link from a message. Review the detected tracking parameters, uncheck anything you want to keep and copy the result.
+In Firefox for desktop or Android, open LinkTrim on a web page or paste a link from a message. Review the detected tracking parameters, uncheck anything you want to keep and copy the result.
 
 • Recognizes UTM campaign tags, common click IDs and selected sharing parameters.
 • Keeps the order and encoding of the other parameters, including search terms and video timestamps.
@@ -31,13 +31,14 @@ Suggested category
 Privacy & Security
 
 Reviewer notes
-Firefox desktop 142 or later. No account or credentials are needed. The only extension permission, activeTab, reads the active URL on invocation. On restricted pages use the paste field. Paste https://example.org/?q=books&utm_source=mail&fbclid=test#results and expect https://example.org/?q=books#results in the preview. Uncheck fbclid to keep it. Verify Copy clean link with a text editor. There is no remote code, telemetry, transpilation or minification. build.py packages plain files and adds the Firefox manifest settings. All executable code is included in the submitted ZIP. No user data is transmitted.
+Firefox 142 or later on desktop and Android. On Android, open the browser menu and select Extensions, then LinkTrim. Mobile layout checks used touch simulation in desktop Firefox. No account or credentials are needed. The only extension permission, activeTab, reads the active URL on invocation. On restricted pages use the paste field. Paste https://example.org/?q=books&utm_source=mail&fbclid=test#results and expect https://example.org/?q=books#results in the preview. Uncheck fbclid to keep it. Verify Copy clean link with a text editor. There is no remote code, telemetry, transpilation or minification. build.py packages plain files and adds the Firefox manifest settings. All executable code is included in the submitted ZIP. No user data is transmitted.
 
 Privacy policy
 Use the text from PRIVACY.md.
 
 Screenshots
 docs/light.png and docs/linktrim-dark-tools.png
+The optional docs/android-layout.png shows a simulated mobile layout.
 
 License
 Choose the license that matches the rights you want to grant before submission.

@@ -1,6 +1,6 @@
 # LinkTrim privacy policy
 
-**Version 1.0.0 · Published by [byteGeekery](https://www.bytegeekery.com/)**
+**Version 1.1.0 · Published by [byteGeekery](https://www.bytegeekery.com/)**
 
 ## What happens to a link
 
