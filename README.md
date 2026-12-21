@@ -5,7 +5,7 @@
   <p>Made by <a href="https://www.bytegeekery.com/"><b>byteGeekery</b></a> · Chrome and Firefox · Version 1.0.0</p>
   <p><a href="https://raw.githubusercontent.com/bytegeekery/LinkTrim/refs/tags/v1.0.0/downloads/LinkTrim-chrome-1.0.0.zip"><b>Download Chrome ZIP</b></a> · <a href="#install">Installation guide</a> · <a href="docs/how-to-use.md">How to use LinkTrim</a> · <a href="PRIVACY.md">Privacy</a></p>
   <img width="43%" src="docs/light.png" alt="LinkTrim showing three selected tracking parameters and the cleaned link in light mode">
-  <img width="43%" src="docs/dark.png" alt="LinkTrim in dark mode">
+  <img width="43%" src="docs/linktrim-dark-tools.png" alt="LinkTrim in dark mode showing https://www.bytegeekery.com/tools.html after removing tracking parameters">
 </div>
 
 ## Try it

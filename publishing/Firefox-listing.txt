@@ -37,7 +37,7 @@ Privacy policy
 Use the text from PRIVACY.md.
 
 Screenshots
-docs/light.png and docs/dark.png
+docs/light.png and docs/linktrim-dark-tools.png
 
 License
 Choose the license that matches the rights you want to grant before submission.
